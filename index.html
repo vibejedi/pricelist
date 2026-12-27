@@ -1094,11 +1094,11 @@ const CATALOG = [
   ]},
   { brand:'Lenovo', series:[
     {name:'Legion 5'}, {name:'Legion 5i'}, {name:'Legion 5 Pro'}, {name:'Legion 5i Pro'},
-    {name:'Legion 7i'}, {name:'Legion 7i Pro'}, {name:'Legion 9'},
+    {name:'Legion 7i'}, {name:'Legion 7i Pro'}, {name:'Legion 7a'}, {name:'Legion 9'},
     {name:'LOQ'}, {name:'X Series'},
     {name:'ThinkPad Series', note:'L13, E14, E15, 16'}, {name:'ThinkBook Series', note:'14, 16'},
     {name:'Yoga 7 Series', note:'14, 16'}, {name:'Yoga 9 Series', note:'14, 16'},
-    {name:'IdeaPad Series', note:'3 / 3i, 5, Pro'}
+    {name:'IdeaPad Series', note:'3 / 3i, 5, Pro'}, {name:'Googlebook 15.3'}
   ]},
   { brand:'Alienware', series:[
     {name:'Aurora 16 Series', note:'16, 16X'}, {name:'Area 51 16'}, {name:'Area 51 18'}
@@ -1109,11 +1109,11 @@ const CATALOG = [
   { brand:'Acer', series:[
     {name:'Nitro 15'}, {name:'Nitro 16'}, {name:'Nitro 17'}, {name:'Nitro Slim 16'},
     {name:'Predator Neo 14'}, {name:'Predator 16 Series', note:'16, 16s'}, {name:'Predator 18'},
-    {name:'Swift Series', note:'Swift, Swift X'}, {name:'Aspire'}, {name:'Swift Go'}
+    {name:'Swift Series', note:'Swift, Swift X'}, {name:'Aspire'}, {name:'Swift Go'}, {name:'Revo Box AI Mini PC'}
   ]},
   { brand:'HP', series:[
     {name:'Omen Transcend 14'}, {name:'Omen Max 16'}, {name:'Omen 16'},
-    {name:'Victus 15'}, {name:'OmniBook', note:'3, 5, 7, X Flip'}
+    {name:'Victus 15'}, {name:'OmniBook', note:'3, 5, 7'}, {name:'OmniBook X Flip 16'}
   ]},
   { brand:'MSI', series:[
     {name:'Vector 16'}, {name:'Vector A18'}, {name:'Stealth 14'}, {name:'Stealth 16'},
@@ -1126,7 +1126,7 @@ const CATALOG = [
     {name:'Surface Laptop'}
   ]},
   { brand:'Dell',      series:[
-    {name:'Inspiron 14'}, {name:'Pro Max 16'}
+    {name:'Inspiron 14'}, {name:'XPS 13'}, {name:'Pro Max 16'}, {name:'Slim Desktop PC'}
   ]},
   { brand:'NAGA Philippines', series:[], soon:true }
 ];
@@ -1195,7 +1195,7 @@ function budgetTier(l){
   return 'high';
 }
 /* Productivity = ultrabooks / creator lines; everything else = gaming. */
-const PRODUCTIVITY_RE = /(zenbook|vivobook|thinkpad|thinkbook|yoga|ideapad|swift|aspire|omnibook|summit|x series|prestige|expertbook|modern|inspiron|latitude|xps|surface|pro max)/i;
+const PRODUCTIVITY_RE = /(zenbook|vivobook|thinkpad|thinkbook|yoga|ideapad|swift|aspire|omnibook|summit|x series|prestige|expertbook|modern|inspiron|latitude|xps|surface|pro max|googlebook|desktop pc|mini pc)/i;
 function seriesUse(name){ return PRODUCTIVITY_RE.test(name||'') ? 'productivity' : 'gaming'; }
 function applyUse(){ laptops.forEach(l=>{ l.use = seriesUse(l.series || l.model); }); }
 applyUse();
@@ -1251,6 +1251,7 @@ function gpuTier(l){
   if(/5050/i.test(g))      return 'RTX 5050';
   if(/\barc\b/i.test(g))   return 'Intel Arc';
   if(/iris xe/i.test(g))   return 'Iris Xe';
+  if(/intel graphics/i.test(g)) return 'Intel Graphics';
   if(/adreno/i.test(g))    return 'Adreno';
   if(/radeon/i.test(g))    return 'Radeon';
   return 'GPU';
