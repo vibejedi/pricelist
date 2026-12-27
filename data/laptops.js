@@ -7,6 +7,109 @@ window.JLS_DATA = {
   "laptops": [
     {
       "brand": "Lenovo",
+      "model": "Legion 7a 16",
+      "series": "Legion 7a",
+      "year": "2026",
+      "cpu": "AMD Ryzen AI 9 HX 470 12 Cores",
+      "gpu": "NVIDIA GeForce RTX 5070 12GB",
+      "ram": "32GB LPDDR5X 8533MT/s (onboard)",
+      "storage": "1TB SSD",
+      "display": "16\" WQXGA 2560x1600p OLED 240hz Display",
+      "color": "Glacier White",
+      "price": 179000,
+      "srp": 0,
+      "promo": "NEW OFFER",
+      "stock": "ask",
+      "fixed": true,
+      "photos": 4
+    },
+    {
+      "brand": "Lenovo",
+      "model": "Googlebook 15.3",
+      "series": "Googlebook 15.3",
+      "year": "2026",
+      "cpu": "Intel Core Ultra 5 325 8 Cores (47 TOPS NPU)",
+      "gpu": "Intel Graphics (Integrated)",
+      "ram": "16GB LPDDR5X 6800MT/s (onboard)",
+      "storage": "512GB SSD",
+      "display": "15.3\" 3K 2880x1800p OLED Touchscreen 120hz Display",
+      "color": "Cloud Grey",
+      "price": 74500,
+      "srp": 0,
+      "promo": "RUNS GOOGLEBOOK OS, NOT WINDOWS",
+      "stock": "ask",
+      "photos": 4
+    },
+    {
+      "brand": "HP",
+      "model": "OmniBook X Flip 16",
+      "series": "OmniBook X Flip 16",
+      "year": "2026",
+      "cpu": "AMD Ryzen AI 7 445 6 Cores (50 TOPS NPU)",
+      "gpu": "AMD Radeon 840M (Integrated)",
+      "ram": "16GB LPDDR5X 8000MT/s",
+      "storage": "1TB SSD",
+      "display": "16\" 1920x1200p OLED Touchscreen 60hz Display (2-in-1)",
+      "color": "Meteor Silver",
+      "price": 74500,
+      "srp": 0,
+      "promo": "NEW OFFER",
+      "stock": "ask",
+      "photos": 4
+    },
+    {
+      "brand": "Dell",
+      "model": "XPS 13 2026",
+      "series": "XPS 13",
+      "year": "2026",
+      "cpu": "Intel Core Ultra 7 355 8 Cores (49 TOPS NPU)",
+      "gpu": "Intel Graphics (Integrated)",
+      "ram": "16GB LPDDR5X 7467MT/s",
+      "storage": "512GB SSD",
+      "display": "13.4\" 2.5K 2560x1440p Touchscreen 120hz Display",
+      "color": "Storm",
+      "price": 105000,
+      "srp": 0,
+      "promo": "NEW OFFER",
+      "stock": "ask",
+      "photos": 6
+    },
+    {
+      "brand": "Dell",
+      "model": "Slim Desktop PC DS1265",
+      "series": "Slim Desktop PC",
+      "year": "2026",
+      "cpu": "AMD Ryzen 7 170 8 Cores",
+      "gpu": "AMD Radeon 660M (Integrated)",
+      "ram": "16GB 4800Mhz DDR5",
+      "storage": "1TB SSD",
+      "display": "",
+      "color": "Black",
+      "price": 69000,
+      "srp": 0,
+      "promo": "DESKTOP PC, KEYBOARD & MOUSE INCLUDED, NO MONITOR",
+      "stock": "ask",
+      "photos": 5
+    },
+    {
+      "brand": "Acer",
+      "model": "Revo Box AI Mini PC",
+      "series": "Revo Box AI Mini PC",
+      "year": "2026",
+      "cpu": "AMD Ryzen AI 9 465 10 Cores (50 TOPS NPU)",
+      "gpu": "AMD Radeon 880M (Integrated)",
+      "ram": "16GB DDR5",
+      "storage": "512GB SSD",
+      "display": "",
+      "color": "Black",
+      "price": 59000,
+      "srp": 0,
+      "promo": "MINI DESKTOP PC, NO MONITOR, KEYBOARD OR MOUSE",
+      "stock": "ask",
+      "photos": 4
+    },
+    {
+      "brand": "Lenovo",
       "model": "Yoga 7i 2-in-1 16",
       "series": "Yoga 7 Series",
       "year": "2025",
@@ -543,13 +646,13 @@ window.JLS_DATA = {
       "year": "2025",
       "cpu": "Intel Core Ultra 9 285H",
       "gpu": "NVIDIA GeForce RTX 5070 8GB 100W TGP",
-      "ram": "32GB (1x16GB) 7457mhz Dual Channel DDR5",
+      "ram": "32GB LPDDR5X 7467MT/s",
       "storage": "1TB M.2 NVMe PCIe Gen 4 SSD",
       "display": "14.0\" WQXGA 2880x1800p OLED 120hz Display",
-      "color": "Dark Gray",
-      "price": 125000,
+      "color": "Shadow Black",
+      "price": 145000,
       "srp": 215000,
-      "promo": "OLD OFFER",
+      "promo": "NEW OFFER",
       "stock": "ask",
       "photos": 1
     },
@@ -1082,6 +1185,30 @@ window.JLS_DATA = {
     }
   ],
   "PHOTO_DIRS": {
+    "Lenovo|Legion 7a 16": [
+      "lenovo-legion-7a-16",
+      4
+    ],
+    "Lenovo|Googlebook 15.3": [
+      "lenovo-googlebook-15-3",
+      4
+    ],
+    "HP|OmniBook X Flip 16": [
+      "hp-omnibook-x-flip-16",
+      4
+    ],
+    "Dell|XPS 13 2026": [
+      "dell-xps-13-2026",
+      6
+    ],
+    "Dell|Slim Desktop PC DS1265": [
+      "dell-slim-desktop-ds1265",
+      5
+    ],
+    "Acer|Revo Box AI Mini PC": [
+      "acer-revo-box-ai-mini-pc",
+      4
+    ],
     "Lenovo|Yoga 7i 2-in-1 16": [
       "lenovo-yoga-7i-2-in-1-16",
       6
