@@ -7,6 +7,23 @@ window.JLS_DATA = {
   "laptops": [
     {
       "brand": "Acer",
+      "model": "Nitro Slim 16",
+      "series": "Nitro Slim 16",
+      "year": "",
+      "cpu": "AMD Ryzen AI 7 350 8 Cores",
+      "gpu": "NVIDIA GeForce RTX 5070ti 12GB",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "display": "16\" WQXGA 2560x1600p 180hz Display",
+      "color": "Obsidian Black",
+      "price": 129000,
+      "srp": 0,
+      "promo": "NEW OFFER",
+      "stock": "ask",
+      "photos": 12
+    },
+    {
+      "brand": "Acer",
       "model": "Predator Helios Neo 18 AI",
       "series": "Predator 18",
       "year": "2025",
@@ -204,10 +221,11 @@ window.JLS_DATA = {
       "storage": "1TB M.2 NVMe PCIe Gen 4 SSD",
       "display": "16.0\" QHD 2560x1440p IPS 120hz Display",
       "color": "Gray",
-      "price": 79900,
+      "price": 84500,
       "srp": 99500,
       "promo": "NEW OFFER",
       "stock": "ask",
+      "fixed": true,
       "photos": 1
     },
     {
@@ -1045,6 +1063,10 @@ window.JLS_DATA = {
     }
   ],
   "PHOTO_DIRS": {
+    "Acer|Nitro Slim 16": [
+      "acer-nitro-slim-16",
+      12
+    ],
     "Acer|Predator Helios Neo 18 AI": [
       "acer-predator-helios-neo-18-ai",
       10
