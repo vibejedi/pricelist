@@ -485,6 +485,7 @@
   .featband-title{font-family:'Gaegu';font-weight:700;font-size:20px;margin:2px 0 12px;display:flex;align-items:center;gap:8px;}
   .featband-title::after{content:"";flex:1;height:0;border-top:2.5px dashed var(--line);}
   .featband{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:26px;}
+  @media(min-width:981px){ .featband:has(> :nth-child(3)){grid-template-columns:repeat(3,1fr);} }
   .featcard{position:relative;border-width:3px;box-shadow:5px 5px 0 var(--acc-soft);}
   .featcard .car{aspect-ratio:1/1;min-height:0;}
   .feat-ribbon{position:absolute;top:0;left:0;z-index:3;background:var(--acc);color:#fff;font-family:'Gaegu';font-weight:700;
@@ -944,19 +945,20 @@ const FREEBIES = {
 const NOTICE = {
   show: true,
   title: 'Please read before ordering',
-  text: 'Due to the AI chip shortage, prices and availability move constantly. Every laptop is listed as a price range rather than a fixed price — please message us to confirm the exact price and stock before you order.',
+  text: 'Due to the AI chip shortage, prices and availability move constantly. Most laptops are listed as a price range rather than a fixed price — please message us to confirm the exact price and stock before you order.',
   points: [
     'The lower figure is the best case; the upper figure is the ceiling for that model.',
     'LIGHTLY USED, OPEN BOX and BROWN BOX units are priced closer to the bottom of the range.'
   ]
 };
 
-/* FEATURED — the 2 laptops spotlighted at the top of "Browse laptops".
+/* FEATURED — the laptops (2 or 3) spotlighted at the top of "Browse laptops".
    Match each by "Brand|Model" exactly as written in the laptops list below.
-   The featured band always shows these 2, regardless of the active filters. */
+   The featured band always shows these, regardless of the active filters. */
 const FEATURED = [
   "Alienware|16 Aurora 5050",
-  "Acer|Predator Helios Neo 16S 5070ti"
+  "Acer|Predator Helios Neo 16S 5070ti",
+  "Acer|Nitro Slim 16"
 ];
 
 /* Customer reviews — paste your best quotes from facebook.com/jlstop/reviews.
@@ -1106,7 +1108,7 @@ const CATALOG = [
     {name:'Blade 14'}, {name:'Blade 16'}, {name:'Blade 18'}
   ]},
   { brand:'Acer', series:[
-    {name:'Nitro 15'}, {name:'Nitro 16'}, {name:'Nitro 17'},
+    {name:'Nitro 15'}, {name:'Nitro 16'}, {name:'Nitro 17'}, {name:'Nitro Slim 16'},
     {name:'Predator Neo 14'}, {name:'Predator 16 Series', note:'16, 16s'}, {name:'Predator 18'},
     {name:'Swift Series', note:'Swift, Swift X'}, {name:'Aspire'}, {name:'Swift Go'}
   ]},
