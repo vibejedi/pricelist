@@ -6,6 +6,24 @@
 window.JLS_DATA = {
   "laptops": [
     {
+      "brand": "Lenovo",
+      "model": "Yoga 7i 2-in-1 16",
+      "series": "Yoga 7 Series",
+      "year": "2025",
+      "cpu": "Intel Core Ultra 5 226V 8 Cores (40 TOPS NPU)",
+      "gpu": "Intel Arc Graphics (Integrated)",
+      "ram": "16GB LPDDR5X 8533MT/s (onboard)",
+      "storage": "512GB SSD",
+      "display": "16\" WUXGA 1920x1200p IPS Touchscreen 60hz Display",
+      "color": "Luna Grey",
+      "price": 63500,
+      "srp": 0,
+      "promo": "NEW OFFER",
+      "stock": "ask",
+      "fixed": true,
+      "photos": 6
+    },
+    {
       "brand": "Acer",
       "model": "Nitro Slim 16",
       "series": "Nitro Slim 16",
@@ -1064,6 +1082,10 @@ window.JLS_DATA = {
     }
   ],
   "PHOTO_DIRS": {
+    "Lenovo|Yoga 7i 2-in-1 16": [
+      "lenovo-yoga-7i-2-in-1-16",
+      6
+    ],
     "Acer|Nitro Slim 16": [
       "acer-nitro-slim-16",
       12
