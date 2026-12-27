@@ -21,7 +21,7 @@ window.JLS_DATA = {
       "promo": "",
       "stock": "ask",
       "fixed": true,
-      "photos": 0
+      "photos": 10
     },
     {
       "brand": "Lenovo",
@@ -38,7 +38,7 @@ window.JLS_DATA = {
       "srp": 0,
       "promo": "",
       "stock": "ask",
-      "photos": 0
+      "photos": 6
     },
     {
       "brand": "Gigabyte",
@@ -55,7 +55,7 @@ window.JLS_DATA = {
       "srp": 0,
       "promo": "",
       "stock": "ask",
-      "photos": 0
+      "photos": 6
     },
     {
       "brand": "ASUS",
@@ -1045,6 +1045,18 @@ window.JLS_DATA = {
     }
   ],
   "PHOTO_DIRS": {
+    "Acer|Predator Helios Neo 18 AI": [
+      "acer-predator-helios-neo-18-ai",
+      10
+    ],
+    "Lenovo|Legion 5i White": [
+      "lenovo-legion-5i-white",
+      6
+    ],
+    "Gigabyte|A16 Gaming": [
+      "gigabyte-a16-gaming",
+      6
+    ],
     "Acer|Predator Helios Neo 16S 5070ti": [
       "acer-helios-neo-16s-5070ti",
       2

@@ -16,6 +16,7 @@ The "Photos now" column below is just a snapshot from when this file was written
 | `acer-predator-helios-neo-14-ai` | 2 | Acer Predator Helios Neo 14 AI |
 | `acer-nitro-v15-2025` | 2 | Acer Nitro V15 2025 |
 | `acer-nitro-v16-2025` | 2 | Acer Nitro V16 2025 |
+| `acer-predator-helios-neo-18-ai` | 10 | Acer Predator Helios Neo 18 AI |
 | `acer-predator-helios-neo-16s-2025-5060` | 0 | Acer Predator Helios Neo 16S 2025 5060 |
 | `alienware-16-aurora-2025-5050` | 0 | Alienware 16 Aurora 2025 5050 |
 | `alienware-16-aurora-2025-5060` | 0 | Alienware 16 Aurora 2025 5060 |
@@ -34,6 +35,7 @@ The "Photos now" column below is just a snapshot from when this file was written
 | `asus-zephyrus-g16-5070-2025` | 2 | ASUS ROG Zephyrus G16 5070 2025 |
 | `dell-inspiron-14` | 0 | Dell Inspiron 14 (photos pending) |
 | `dell-pro-max-16` | 0 | Dell Pro Max 16 (photos pending) |
+| `gigabyte-a16-gaming` | 6 | Gigabyte A16 Gaming |
 | `gigabyte-aorus-master-16-5080` | 2 | Gigabyte AORUS Master 16 2025 5080 |
 | `hp-omnibook-3-14` | 0 | HP OmniBook 3 14 (photos pending) |
 | `hp-omen-max-16-5070ti` | 0 | HP Omen Max 16 5070ti |
@@ -45,6 +47,7 @@ The "Photos now" column below is just a snapshot from when this file was written
 | `legion-5i-pro-g10-5070` | 2 | Lenovo Legion 5i Pro Gen 10 5070 |
 | `legion-7i-2025-white-5070` | 2 | Lenovo Legion 7i (2025) White 5070 |
 | `legion-7i-pro-g10-5080` | 2 | Lenovo Legion 7i Pro Gen 10 5080 |
+| `lenovo-legion-5i-white` | 6 | Lenovo Legion 5i White |
 | `lenovo-legion-5-gen-10-5070` | 0 | Lenovo Legion 5 Gen 10 5070 |
 | `lenovo-legion-5-ryzen-gen-10-5060` | 0 | Lenovo Legion 5 (Ryzen) Gen 10 5060 |
 | `lenovo-legion-5i-pro-gen-10-5070ti` | 0 | Lenovo Legion 5i Pro Gen 10 5070ti |
