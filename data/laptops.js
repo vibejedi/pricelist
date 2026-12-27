@@ -20,6 +20,7 @@ window.JLS_DATA = {
       "srp": 0,
       "promo": "NEW OFFER",
       "stock": "ask",
+      "fixed": true,
       "photos": 12
     },
     {
