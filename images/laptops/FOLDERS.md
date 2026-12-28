@@ -62,6 +62,10 @@ The "Photos now" column below is just a snapshot from when this file was written
 | `dell-slim-desktop-ds1265` | 5 | Dell Slim Desktop PC DS1265 |
 | `acer-revo-box-ai-mini-pc` | 4 | Acer Revo Box AI Mini PC |
 | `lenovo-yoga-7i-2-in-1-16` | 6 | Lenovo Yoga 7i 2-in-1 16 |
+| `lenovo-legion-5a-15-3` | 0 | Lenovo Legion 5a 15.3 (photos pending) |
+| `msi-crosshair-16-max-hx` | 0 | MSI Crosshair 16 Max HX (photos pending) |
+| `msi-cyborg-15-5060` | 0 | MSI Cyborg 15 5060 (photos pending) |
+| `asus-rog-flow-z13` | 0 | ASUS ROG Flow Z13 (photos pending) |
 | `microsoft-surface-laptop-7` | 0 | Microsoft Surface Laptop 7 13.8 (photos pending) |
 | `loq-2025-5060-17` | 2 | Lenovo LOQ 2025 5060 17 |
 | `msi-vector-16-hx-2025-5070ti` | 0 | MSI Vector 16 HX 2025 5070ti |

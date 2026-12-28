@@ -7,6 +7,91 @@ window.JLS_DATA = {
   "laptops": [
     {
       "brand": "Lenovo",
+      "model": "Legion 5a 15.3",
+      "series": "Legion 5a",
+      "year": "2026",
+      "cpu": "AMD Ryzen 7 250",
+      "gpu": "NVIDIA GeForce RTX 5070 8GB",
+      "ram": "16GB DDR5",
+      "storage": "512GB SSD",
+      "display": "15.3\" WQXGA 2560x1600p OLED 165hz Display",
+      "color": "",
+      "price": 109900,
+      "srp": 0,
+      "promo": "NEW OFFER",
+      "stock": "ask",
+      "photos": 0
+    },
+    {
+      "brand": "MSI",
+      "model": "Crosshair 16 Max HX",
+      "series": "Crosshair 16 Max",
+      "year": "2026",
+      "cpu": "Intel Core Ultra 7 255HX 20 Cores",
+      "gpu": "NVIDIA GeForce RTX 5060 8GB",
+      "ram": "16GB DDR5",
+      "storage": "1TB SSD",
+      "display": "16\" QHD+ 2560x1600p OLED 165hz Display",
+      "color": "",
+      "price": 95000,
+      "srp": 0,
+      "promo": "NEW OFFER",
+      "stock": "ask",
+      "photos": 0
+    },
+    {
+      "brand": "MSI",
+      "model": "Cyborg 15 5060",
+      "series": "Cyborg 15",
+      "year": "2026",
+      "cpu": "Intel Core 7 240H 10 Cores",
+      "gpu": "NVIDIA GeForce RTX 5060 8GB",
+      "ram": "16GB DDR5",
+      "storage": "1TB SSD",
+      "display": "15.6\" FHD 1920x1080p IPS-Level 144hz Display",
+      "color": "Translucent Black",
+      "price": 84500,
+      "srp": 0,
+      "promo": "NEW OFFER",
+      "stock": "ask",
+      "photos": 0
+    },
+    {
+      "brand": "ASUS",
+      "model": "ROG Flow Z13",
+      "series": "ROG Flow Z13",
+      "year": "2025",
+      "cpu": "AMD Ryzen AI MAX 390 12 Cores",
+      "gpu": "AMD Radeon 8050S (Integrated)",
+      "ram": "32GB LPDDR5X 8000MT/s (onboard)",
+      "storage": "1TB PCIe Gen 4 SSD",
+      "display": "13.4\" 2.5K 2560x1600p Touchscreen 180hz Display (2-in-1)",
+      "color": "Off Black",
+      "price": 129900,
+      "srp": 0,
+      "promo": "NEW OFFER",
+      "stock": "ask",
+      "photos": 0
+    },
+    {
+      "brand": "ASUS",
+      "model": "ROG Strix G16 i7 5070",
+      "series": "ROG Strix G16",
+      "year": "2025",
+      "cpu": "Intel Core i7-14650HX 16 Cores",
+      "gpu": "NVIDIA GeForce RTX 5070 8GB",
+      "ram": "16GB DDR5",
+      "storage": "1TB SSD",
+      "display": "16\" WUXGA 1920x1200p 165hz Display",
+      "color": "Eclipse Gray",
+      "price": 119900,
+      "srp": 0,
+      "promo": "NEW OFFER",
+      "stock": "ask",
+      "photos": 2
+    },
+    {
+      "brand": "Lenovo",
       "model": "Legion 7a 16",
       "series": "Legion 7a",
       "year": "2026",
@@ -1185,6 +1270,10 @@ window.JLS_DATA = {
     }
   ],
   "PHOTO_DIRS": {
+    "ASUS|ROG Strix G16 i7 5070": [
+      "asus-strix-16-5070ti-9955hx",
+      2
+    ],
     "Lenovo|Legion 7a 16": [
       "lenovo-legion-7a-16",
       4
