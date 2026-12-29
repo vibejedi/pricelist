@@ -960,7 +960,7 @@ window.JLS_DATA = {
       "srp": 0,
       "promo": "NEW OFFER",
       "stock": "in",
-      "photos": 2
+      "photos": 4
     },
     {
       "brand": "HP",
@@ -977,7 +977,7 @@ window.JLS_DATA = {
       "srp": 0,
       "promo": "NEW OFFER",
       "stock": "in",
-      "photos": 2
+      "photos": 1
     },
     {
       "brand": "ASUS",
@@ -1011,7 +1011,7 @@ window.JLS_DATA = {
       "srp": 0,
       "promo": "NEW OFFER",
       "stock": "in",
-      "photos": 3
+      "photos": 4
     },
     {
       "brand": "ASUS",
@@ -1028,7 +1028,7 @@ window.JLS_DATA = {
       "srp": 0,
       "promo": "NEW OFFER",
       "stock": "in",
-      "photos": 4
+      "photos": 5
     },
     {
       "brand": "Dell",
@@ -1045,7 +1045,7 @@ window.JLS_DATA = {
       "srp": 0,
       "promo": "NEW OFFER",
       "stock": "in",
-      "photos": 2
+      "photos": 3
     },
     {
       "brand": "Dell",
@@ -1062,7 +1062,7 @@ window.JLS_DATA = {
       "srp": 0,
       "promo": "NEW OFFER",
       "stock": "in",
-      "photos": 3
+      "photos": 4
     },
     {
       "brand": "Lenovo",
@@ -1335,11 +1335,11 @@ window.JLS_DATA = {
     ],
     "ASUS|Zenbook A14": [
       "asus-zenbook-a14",
-      3
+      4
     ],
     "ASUS|Zenbook 14 OLED": [
       "asus-zenbook-14-oled",
-      4
+      5
     ],
     "Acer|Predator Helios Neo 14 AI": [
       "acer-predator-helios-neo-14-ai",
@@ -1347,7 +1347,7 @@ window.JLS_DATA = {
     ],
     "Dell|Pro Max 16": [
       "dell-pro-max-16",
-      2
+      3
     ],
     "Microsoft|Surface Laptop 7 13.8": [
       "microsoft-surface-laptop-7",
@@ -1355,15 +1355,15 @@ window.JLS_DATA = {
     ],
     "Acer|Aspire 14 AI": [
       "acer-aspire-14-ai",
-      2
+      4
     ],
     "HP|OmniBook 3 14": [
       "hp-omnibook-3-14",
-      2
+      1
     ],
     "Dell|Inspiron 14": [
       "dell-inspiron-14",
-      3
+      4
     ],
     "Lenovo|ThinkPad L13 Gen 4": [
       "lenovo-thinkpad-l13-gen4",
