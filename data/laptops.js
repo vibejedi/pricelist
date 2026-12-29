@@ -454,11 +454,11 @@ window.JLS_DATA = {
     },
     {
       "brand": "Alienware",
-      "model": "Area 51 16",
+      "model": "Area 51 16 5070ti",
       "series": "Area 51 16",
       "year": "2025",
       "cpu": "Intel Core Ultra 9 275HX 24 Cores",
-      "gpu": "NVIDIA GeForce RTX 5080 16GB 175W TGP",
+      "gpu": "NVIDIA GeForce RTX 5070ti 12GB",
       "ram": "32GB (2x16GB) 6400Mhz Dual Channel DDR5",
       "storage": "1TB M.2 NVMe PCIe Gen 4 SSD",
       "display": "16.0\" QHD 2560x1600p IPS 240hz Display 100% DCI-P3 500 Nits",
@@ -1007,7 +1007,7 @@ window.JLS_DATA = {
       "storage": "1TB SSD",
       "display": "14\" 3K 2880x1800p OLED 120hz Display",
       "color": "Platinum White",
-      "price": 154500,
+      "price": 179900,
       "srp": 0,
       "promo": "NEW OFFER",
       "stock": "in",
@@ -1388,6 +1388,10 @@ window.JLS_DATA = {
     ],
     "Alienware|16 Aurora 5060": [
       "alienware-16-aurora-2025-5050",
+      2
+    ],
+    "Alienware|Area 51 16 5070ti": [
+      "alienware-area51-16-5070ti",
       2
     ],
     "Alienware|Area 51 16": [
