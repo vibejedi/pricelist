@@ -362,7 +362,7 @@ window.JLS_DATA = {
       "color": "Black",
       "price": 59900,
       "srp": 67000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -379,7 +379,7 @@ window.JLS_DATA = {
       "color": "Black",
       "price": 99000,
       "srp": 109000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -396,7 +396,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 108000,
       "srp": 103499,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -448,7 +448,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 105000,
       "srp": 109500,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -465,7 +465,7 @@ window.JLS_DATA = {
       "color": "Dark Side of the Moon",
       "price": 199900,
       "srp": 230000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -482,7 +482,7 @@ window.JLS_DATA = {
       "color": "Dark Side of the Moon",
       "price": 219000,
       "srp": 230000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -499,7 +499,7 @@ window.JLS_DATA = {
       "color": "Dark Side of the Moon",
       "price": 209900,
       "srp": 245000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -516,7 +516,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 139900,
       "srp": 164000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "in",
       "photos": 1
     },
@@ -533,7 +533,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 235000,
       "srp": 264000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -550,7 +550,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 169900,
       "srp": 204000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -567,7 +567,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 135000,
       "srp": 204000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -584,7 +584,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 159500,
       "srp": 204000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -601,7 +601,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 189900,
       "srp": 235000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -618,7 +618,7 @@ window.JLS_DATA = {
       "color": "Eclipse Gray",
       "price": 129900,
       "srp": 0,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -635,7 +635,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 115000,
       "srp": 129000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "in",
       "photos": 1
     },
@@ -669,7 +669,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 139900,
       "srp": 159000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -686,7 +686,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 205000,
       "srp": 0,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "in",
       "photos": 1
     },
@@ -703,7 +703,7 @@ window.JLS_DATA = {
       "color": "Black",
       "price": 129900,
       "srp": 156000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -720,7 +720,7 @@ window.JLS_DATA = {
       "color": "Black",
       "price": 169900,
       "srp": 215000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -754,7 +754,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 74500,
       "srp": 0,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -771,7 +771,7 @@ window.JLS_DATA = {
       "color": "Black",
       "price": 119000,
       "srp": 149000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -788,7 +788,7 @@ window.JLS_DATA = {
       "color": "White",
       "price": 139000,
       "srp": 153500,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "in",
       "photos": 1
     },
@@ -805,7 +805,7 @@ window.JLS_DATA = {
       "color": "Black",
       "price": 149900,
       "srp": 165000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -822,7 +822,7 @@ window.JLS_DATA = {
       "color": "Eclipse Black",
       "price": 99900,
       "srp": 101000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "in",
       "photos": 1
     },
@@ -839,7 +839,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 129900,
       "srp": 148000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -856,7 +856,7 @@ window.JLS_DATA = {
       "color": "Eclipse Black",
       "price": 109000,
       "srp": 104500,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "in",
       "photos": 1
     },
@@ -873,7 +873,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 158000,
       "srp": 169000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -890,7 +890,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 199900,
       "srp": 215000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -907,7 +907,7 @@ window.JLS_DATA = {
       "color": "Light Gray",
       "price": 89900,
       "srp": 99000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -924,7 +924,7 @@ window.JLS_DATA = {
       "color": "Light Gray",
       "price": 89900,
       "srp": 119000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "out",
       "photos": 1
     },
@@ -1145,7 +1145,7 @@ window.JLS_DATA = {
       "color": "Black",
       "price": 149900,
       "srp": 0,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -1162,7 +1162,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 269000,
       "srp": 0,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -1179,7 +1179,7 @@ window.JLS_DATA = {
       "color": "Black",
       "price": 99000,
       "srp": 119900,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -1196,7 +1196,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 89900,
       "srp": 114500,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -1213,7 +1213,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 89900,
       "srp": 109500,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -1230,7 +1230,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 311870,
       "srp": 362700,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -1247,7 +1247,7 @@ window.JLS_DATA = {
       "color": "Gray",
       "price": 224500,
       "srp": 249900,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     },
@@ -1264,7 +1264,7 @@ window.JLS_DATA = {
       "color": "Black",
       "price": 139900,
       "srp": 138000,
-      "promo": "OLD OFFER",
+      "promo": "",
       "stock": "ask",
       "photos": 1
     }
