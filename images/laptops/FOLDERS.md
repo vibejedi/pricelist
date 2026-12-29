@@ -11,7 +11,7 @@ The "Photos now" column below is just a snapshot from when this file was written
 
 | Folder (`images/laptops/…`) | Photos now | Models using it |
 |---|---|---|
-| `acer-aspire-14-ai` | 0 | Acer Aspire 14 AI (photos pending) |
+| `acer-aspire-14-ai` | 4 | Acer Aspire 14 AI |
 | `acer-helios-neo-16s-5070ti` | 2 | Acer Predator Helios Neo 16s 2025 5070ti |
 | `acer-predator-helios-neo-14-ai` | 2 | Acer Predator Helios Neo 14 AI |
 | `acer-nitro-slim-16` | 12 | Acer Nitro Slim 16 |
@@ -30,15 +30,15 @@ The "Photos now" column below is just a snapshot from when this file was written
 | `asus-scar-16-5080` | 2 | ASUS ROG Scar 16 2025 5080 |
 | `asus-tuf-a16-5070` | 2 | ASUS TUF A16 5070<br>ASUS TUF A16 5060 (shares this folder) |
 | `asus-tuf-f16` | 0 | ASUS TUF F16 (photos pending) |
-| `asus-zenbook-14-oled` | 0 | ASUS Zenbook 14 OLED (photos pending) |
-| `asus-zenbook-a14` | 0 | ASUS Zenbook A14 (photos pending) |
+| `asus-zenbook-14-oled` | 5 | ASUS Zenbook 14 OLED |
+| `asus-zenbook-a14` | 4 | ASUS Zenbook A14 |
 | `asus-zephyrus-g14-5070ti` | 2 | ASUS ROG Zephyrus G14 2025 5070ti |
 | `asus-zephyrus-g16-5070-2025` | 2 | ASUS ROG Zephyrus G16 5070 2025 |
-| `dell-inspiron-14` | 0 | Dell Inspiron 14 (photos pending) |
-| `dell-pro-max-16` | 0 | Dell Pro Max 16 (photos pending) |
+| `dell-inspiron-14` | 4 | Dell Inspiron 14 |
+| `dell-pro-max-16` | 3 | Dell Pro Max 16 |
 | `gigabyte-a16-gaming` | 6 | Gigabyte A16 Gaming |
 | `gigabyte-aorus-master-16-5080` | 2 | Gigabyte AORUS Master 16 2025 5080 |
-| `hp-omnibook-3-14` | 0 | HP OmniBook 3 14 (photos pending) |
+| `hp-omnibook-3-14` | 1 | HP OmniBook 3 14 |
 | `hp-omen-max-16-5070ti` | 0 | HP Omen Max 16 5070ti |
 | `hp-omen-max-16-5080` | 2 | HP Omen Max 16 5080 |
 | `hp-omen-transcend-14-5070` | 2 | HP Omen Transcend 14 5070 |
@@ -66,7 +66,7 @@ The "Photos now" column below is just a snapshot from when this file was written
 | `msi-crosshair-16-max-hx` | 4 | MSI Crosshair 16 Max HX |
 | `msi-cyborg-15-5060` | 4 | MSI Cyborg 15 5060 |
 | `asus-rog-flow-z13` | 3 | ASUS ROG Flow Z13 |
-| `microsoft-surface-laptop-7` | 0 | Microsoft Surface Laptop 7 13.8 (photos pending) |
+| `microsoft-surface-laptop-7` | 2 | Microsoft Surface Laptop 7 13.8 |
 | `loq-2025-5060-17` | 2 | Lenovo LOQ 2025 5060 17 |
 | `msi-vector-16-hx-2025-5070ti` | 0 | MSI Vector 16 HX 2025 5070ti |
 | `msi-vector-16hx-5080` | 2 | MSI Vector 16 HX 2025 5080<br>MSI Vector 16 HX 2025 5080 |
