@@ -15,12 +15,12 @@ window.JLS_DATA = {
       "ram": "16GB DDR5",
       "storage": "512GB SSD",
       "display": "15.3\" WQXGA 2560x1600p OLED 165hz Display",
-      "color": "",
+      "color": "Black",
       "price": 109900,
       "srp": 0,
       "promo": "NEW OFFER",
       "stock": "ask",
-      "photos": 0
+      "photos": 4
     },
     {
       "brand": "MSI",
@@ -1270,6 +1270,10 @@ window.JLS_DATA = {
     }
   ],
   "PHOTO_DIRS": {
+    "Lenovo|Legion 5a 15.3": [
+      "lenovo-legion-5a-15-3",
+      4
+    ],
     "ASUS|ROG Strix G16 i7 5070": [
       "asus-strix-16-5070ti-9955hx",
       2
