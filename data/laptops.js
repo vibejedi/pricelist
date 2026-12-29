@@ -71,7 +71,7 @@ window.JLS_DATA = {
       "srp": 0,
       "promo": "NEW OFFER",
       "stock": "ask",
-      "photos": 0
+      "photos": 3
     },
     {
       "brand": "ASUS",
@@ -1270,6 +1270,10 @@ window.JLS_DATA = {
     }
   ],
   "PHOTO_DIRS": {
+    "ASUS|ROG Flow Z13": [
+      "asus-rog-flow-z13",
+      3
+    ],
     "MSI|Cyborg 15 5060": [
       "msi-cyborg-15-5060",
       4
