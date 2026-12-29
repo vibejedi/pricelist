@@ -32,12 +32,12 @@ window.JLS_DATA = {
       "ram": "16GB DDR5",
       "storage": "1TB SSD",
       "display": "16\" QHD+ 2560x1600p OLED 165hz Display",
-      "color": "",
+      "color": "Black",
       "price": 95000,
       "srp": 0,
       "promo": "NEW OFFER",
       "stock": "ask",
-      "photos": 0
+      "photos": 4
     },
     {
       "brand": "MSI",
@@ -1270,6 +1270,10 @@ window.JLS_DATA = {
     }
   ],
   "PHOTO_DIRS": {
+    "MSI|Crosshair 16 Max HX": [
+      "msi-crosshair-16-max-hx",
+      4
+    ],
     "Lenovo|Legion 5a 15.3": [
       "lenovo-legion-5a-15-3",
       4
