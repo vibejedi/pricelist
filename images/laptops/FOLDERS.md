@@ -34,7 +34,7 @@ The "Photos now" column below is just a snapshot from when this file was written
 | `asus-zenbook-a14` | 4 | ASUS Zenbook A14 |
 | `asus-zephyrus-g14-5070ti` | 2 | ASUS ROG Zephyrus G14 2025 5070ti |
 | `asus-zephyrus-g16-5070-2025` | 2 | ASUS ROG Zephyrus G16 5070 2025 |
-| `dell-inspiron-14` | 4 | Dell Inspiron 14 |
+| `dell-14-plus` | 4 | Dell 14 Plus |
 | `dell-pro-max-16` | 3 | Dell Pro Max 16 |
 | `gigabyte-a16-gaming` | 6 | Gigabyte A16 Gaming |
 | `gigabyte-aorus-master-16-5080` | 2 | Gigabyte AORUS Master 16 2025 5080 |
