@@ -227,7 +227,7 @@ window.JLS_DATA = {
       "promo": "NEW OFFER",
       "stock": "ask",
       "fixed": true,
-      "photos": 12
+      "photos": 11
     },
     {
       "brand": "Acer",
@@ -1303,7 +1303,7 @@ window.JLS_DATA = {
     ],
     "Acer|Nitro Slim 16": [
       "acer-nitro-slim-16",
-      12
+      11
     ],
     "Acer|Predator Helios Neo 18 AI": [
       "acer-predator-helios-neo-18-ai",
