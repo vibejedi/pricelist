@@ -1049,8 +1049,8 @@ window.JLS_DATA = {
     },
     {
       "brand": "Dell",
-      "model": "Inspiron 14",
-      "series": "Inspiron 14",
+      "model": "14 Plus",
+      "series": "Dell 14 Plus",
       "year": "2025",
       "cpu": "Intel Core Ultra 7 256V 8 Cores up to 4.8GHz (47 TOPS NPU)",
       "gpu": "Intel Arc Graphics (Integrated)",
@@ -1361,8 +1361,8 @@ window.JLS_DATA = {
       "hp-omnibook-3-14",
       1
     ],
-    "Dell|Inspiron 14": [
-      "dell-inspiron-14",
+    "Dell|14 Plus": [
+      "dell-14-plus",
       4
     ],
     "Lenovo|ThinkPad L13 Gen 4": [
